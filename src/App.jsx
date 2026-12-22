@@ -42,7 +42,7 @@ function App() {
         <a href="https://github.com/shivakumarvallamdasu-rgb?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub  </a>
           | 
         <a href="https://www.linkedin.com/in/vallamdasu-shiva-kumar-b32272382/" target="_blank" rel="noopener noreferrer">  LinkedIn</a>
-          | <a href="25011cseai0361@aiml.suh.edu.in" className="Email-link"> Email</a>
+          | <a href="mailto:25011cseai0361@aiml.suh.edu.in" className="Email-link"> Email</a>
       
       </section>
 
