@@ -39,10 +39,10 @@ function App() {
       <section id="home" className="home">
         <h1>Hi, I'm Shiva Kumar</h1>
         <p>Backend Developer | CSE-AIML Student</p>
-        <a href="https://github.com/shivakumarvallamdasu-rgb?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub  </a>
+        <a href="https://github.com/shivakumarvallamdasu-rgb?tab=repositories" target="_blank" rel="noopener noreferrer"> GitHub  </a>
           | 
-        <a href="https://www.linkedin.com/in/vallamdasu-shiva-kumar-b32272382/" target="_blank" rel="noopener noreferrer">  LinkedIn</a>
-          | <a href="mailto:25011cseai0361@aiml.suh.edu.in" className="Email-link"> Emaail</a>
+        <a href="https://www.linkedin.com/in/vallamdasu-shiva-kumar-b32272382/" target="_blank" rel="noopener noreferrer">  LinkedIn  </a>
+          | <a href="mailto:25011cseai0361@aiml.suh.edu.in" className="Email-link">  Email</a>
       
       </section>
 
